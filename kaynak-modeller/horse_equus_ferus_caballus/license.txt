@@ -1,0 +1,11 @@
+Model Information:
+* title:	Horse (Equus ferus caballus)
+* source:	https://sketchfab.com/3d-models/horse-equus-ferus-caballus-ea9a974658fc4cab9860b75024f51791
+* author:	The University of Edinburgh Open.Ed (https://sketchfab.com/openededinburgh)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Horse (Equus ferus caballus)" (https://sketchfab.com/3d-models/horse-equus-ferus-caballus-ea9a974658fc4cab9860b75024f51791) by The University of Edinburgh Open.Ed (https://sketchfab.com/openededinburgh) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

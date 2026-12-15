@@ -1,0 +1,11 @@
+Model Information:
+* title:	Equine GI Tract
+* source:	https://sketchfab.com/3d-models/equine-gi-tract-3692febcfa34423d9bd9b598f4fe8d04
+* author:	auburton2021 (https://sketchfab.com/auburton2021)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Equine GI Tract" (https://sketchfab.com/3d-models/equine-gi-tract-3692febcfa34423d9bd9b598f4fe8d04) by auburton2021 (https://sketchfab.com/auburton2021) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
