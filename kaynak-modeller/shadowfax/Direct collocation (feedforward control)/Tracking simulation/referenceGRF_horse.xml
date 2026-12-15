@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<OpenSimDocument Version="30000">
+	<ExternalLoads name="referenceGRF">
+		<objects>
+			<ExternalForce name="GRF_left_fore">
+				<!--Name of the body the force is applied to.-->
+				<applied_to_body>finger_l</applied_to_body>
+				<!--Name of the body the force is expressed in (default is ground).-->
+				<force_expressed_in_body>ground</force_expressed_in_body>
+				<!--Name of the body the point is expressed in (default is ground).-->
+				<point_expressed_in_body>ground</point_expressed_in_body>
+				<!--Identifier (string) to locate the force to be applied in the data source.-->
+				<force_identifier>GRF_LF_v</force_identifier>
+				<!--Identifier (string) to locate the point to be applied in the data source.-->
+				<point_identifier>GRF_LF_p</point_identifier>
+				<!--Identifier (string) to locate the torque to be applied in the data source.-->
+				<torque_identifier>GRM_LF_</torque_identifier>
+			</ExternalForce>
+			<ExternalForce name="GRF_left_hind">
+				<!--Name of the body the force is applied to.-->
+				<applied_to_body>toe_l</applied_to_body>
+				<!--Name of the body the force is expressed in (default is ground).-->
+				<force_expressed_in_body>ground</force_expressed_in_body>
+				<!--Name of the body the point is expressed in (default is ground).-->
+				<point_expressed_in_body>ground</point_expressed_in_body>
+				<!--Identifier (string) to locate the force to be applied in the data source.-->
+				<force_identifier>GRF_LH_v</force_identifier>
+				<!--Identifier (string) to locate the point to be applied in the data source.-->
+				<point_identifier>GRF_LH_p</point_identifier>
+				<!--Identifier (string) to locate the torque to be applied in the data source.-->
+				<torque_identifier>GRM_LH_</torque_identifier>
+			</ExternalForce>
+			<ExternalForce name="GRF_right_fore">
+				<applied_to_body>finger_r</applied_to_body>
+				<force_expressed_in_body>ground</force_expressed_in_body>
+				<point_expressed_in_body>ground</point_expressed_in_body>
+				<force_identifier>GRF_RF_v</force_identifier>
+				<point_identifier>GRF_RF_p</point_identifier>
+				<torque_identifier>GRM_RF_</torque_identifier>
+			</ExternalForce>
+			<ExternalForce name="GRF_right_hind">
+				<applied_to_body>toe_r</applied_to_body>
+				<force_expressed_in_body>ground</force_expressed_in_body>
+				<point_expressed_in_body>ground</point_expressed_in_body>
+				<force_identifier>GRF_RH_v</force_identifier>
+				<point_identifier>GRF_RH_p</point_identifier>
+				<torque_identifier>GRM_RH_</torque_identifier>
+			</ExternalForce>
+		</objects>
+		<groups />
+		<!--Storage file (.sto) containing (3) components of force and/or torque and point of application.Note: this file overrides the data source specified by the individual external forces if specified.-->
+        <datafile>referenceGRF_horsetrot3ms.sto</datafile>
+	</ExternalLoads>
+</OpenSimDocument>
