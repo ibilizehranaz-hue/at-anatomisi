@@ -1,0 +1,13 @@
+CompositeMeasure {
+	signature_postfix = run
+	ScriptMeasure {
+		minimize = 0
+		script_file = "measures/jump_measure_forward.lua"
+	}
+
+	#EffortMeasure {
+	#	weight = -0.1
+	#	measure_type = Wang2012
+	#	use_cost_of_transport = 1
+	#}
+}

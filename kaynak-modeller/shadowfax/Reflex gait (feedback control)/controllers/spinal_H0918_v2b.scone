@@ -1,0 +1,80 @@
+SpinalController {
+	<< neural_delays_FEA_v3.zml >>
+	
+	MuscleGroup { 
+		name = HFL 
+		muscles = "ili*;psoas*;rect_fem*" 
+		antagonists = "HEX;HAM" 
+		related = ""
+	}
+	MuscleGroup { 
+		name = HEX 
+		muscles = "glut_max*" 
+		antagonists = "HFL;RFM" 
+		related = ""
+	}
+	MuscleGroup {	
+		name = RFM 
+		muscles = "rect_fem*" 
+		antagonists = "HEX;HAM" 
+		related = "" 
+		#IB_MN_weight = 1~0.02<-8,8> F_IB_weight = 0.1~0.005<0,8> IB_IB_rel_weight = 1~0.01<-4,4> L_MN_weight = 0.5~0.02<0,2> IA_MN_weight = -0.5~0.02<-4,0>
+	}
+	MuscleGroup {	
+		name = HAM 
+		muscles = "hamstrings*;bifemsh*" 
+		antagonists = "HFL;VAS;RFM" 
+		related = "" 
+		#IB_MN_weight = 1~0.02<-8,8> F_IB_weight = 0.1~0.005<0,8> IB_IB_rel_weight = 1~0.01<-4,4> L_MN_weight = 0.5~0.02<0,2> IA_MN_weight = -0.5~0.02<-4,0>
+	}
+	MuscleGroup { 
+		name = VAS 
+		muscles = "vas*;rect_fem*" 
+		antagonists = "HAM;GAS" 
+		related = ""
+		#IB_MN_weight = 2~0.02<-8,8> F_IB_weight = 4~0.005<0,8> L_MN_weight = 0.1~0.02<0,2>
+	}
+	MuscleGroup { 
+		name = ADF 
+		muscles = "tib_ant*" 
+		antagonists = "GAS;SOL" 
+		related = ""
+		#IB_MN_weight = 0.5~0.02<-2,4> L_MN_weight = 1~0.02<0,4>
+	}
+	MuscleGroup { 
+		name = GAS 
+		muscles = "gas*" 
+		antagonists = "ADF;VAS" 
+		related = ""
+		#IB_MN_weight = 2~0.02<-2,4> L_MN_weight = 0.5~0.02<0,4>
+	}
+	MuscleGroup { 
+		name = SOL 
+		muscles = "soleus*" 
+		antagonists = "ADF" 
+		related = ""
+		#IB_MN_weight = 2~0.02<-2,4> L_MN_weight = 0.5~0.02<0,4>
+	}
+
+	signature_postfix = ""
+	planar = 1
+	activation = linear
+	
+	#MN_activation = relu
+	MN_bias = 0.15~0.1<-1,1>
+	L_MN_weight = 1.1~0.1<0,2>
+	L_bias = -1
+
+	IA_bias = 0 #~0.001<-1,1>
+	L_IA_weight = 1 #~0.005<0,2>
+	IA_IA_weight = 0 #-1~0.01<-2,0>
+	IA_MN_weight = -0.7~0.1<-2,0>
+	
+	IB_bias = 0 # -0.2~0.001<-4,0>
+	F_IB_weight = 1 #~0.005<0,8>
+	#L_IB_weight = 0 # .2~0.005<0,2>
+	#IB_IB_ant_weight = -0.92~0.1<-2,2>
+	#IB_IA_weight = 0.2~0.01<0,2>
+	IB_MN_weight = 1.2~0.1<-2,2>
+	IB_MN_ant_weight = -0.8~0.1<-2,2>
+}

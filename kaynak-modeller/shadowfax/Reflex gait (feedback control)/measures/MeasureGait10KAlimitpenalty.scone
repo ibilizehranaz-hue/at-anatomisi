@@ -1,0 +1,33 @@
+CompositeMeasure {
+	signature_postfix = walk
+	ScriptMeasure {
+		minimize = 1
+		script_file = "measures/target_velocity_measure.lua"
+		target_velocity = 1
+	}
+	EffortMeasure {
+		weight = 0.1
+		measure_type = Wang2012
+		use_cost_of_transport = 1
+	}
+	CompositeMeasure {
+		name = JointLimits
+		symmetric = true
+		
+		DofMeasure {
+			dof = ankle_angle
+			threshold = 1
+			threshold_transition = 2
+			weight = 0.1
+			limit_torque { min = 0 max = 0 abs_penalty = 1 }
+			}	
+			DofMeasure {
+				dof = knee_angle
+				threshold = 1
+				threshold_transition = 2
+				weight = 0.1
+				limit_torque { min = 0 max = 0 abs_penalty = 1 }
+			}
+		
+		}
+	}

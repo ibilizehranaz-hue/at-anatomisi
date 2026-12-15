@@ -1,0 +1,26 @@
+CompositeMeasure {
+	signature_postfix = walk
+	ScriptMeasure {
+		minimize = 1
+		script_file = "measures/target_velocity_measure.lua"
+		target_velocity = 1.25
+	}
+	EffortMeasure {
+		weight = 0.1
+		measure_type = Wang2012
+		use_cost_of_transport = 1
+	}
+	MimicMeasure {
+		name = Mimic
+		weight = 10000
+		file = "measures/17D50MHorse_sol5_DC_v14_1.25_periodicmultistepsSCONE.sto"
+		#include_states = "*pelvis_tx;*pelvis_ty;*pelvis_tilt;*.activation;*hip_flexion_r;*hip_flexion_l;*hip_flexion_r_u;*shoulder_flexion_l_u;*shoulder_flexion_r;*shoulder_flexion_l;*shoulder_flexion_r_u;*hip_flexion_l_u;"
+		#include_states = "*pelvis_tx;*pelvis_ty;*pelvis_tilt;*hip_flexion_r;*hip_flexion_l;*hip_flexion_r_u;*shoulder_flexion_l_u;*shoulder_flexion_r;*shoulder_flexion_l;*shoulder_flexion_r_u;*hip_flexion_l_u;"
+		#include_states = "*"
+		exclude_states = "*activation"
+		stop_time = 5
+		#threshold = 0.01
+		average_error_limit = 0.01
+		activation_error_weight = 0.25
+	}
+}

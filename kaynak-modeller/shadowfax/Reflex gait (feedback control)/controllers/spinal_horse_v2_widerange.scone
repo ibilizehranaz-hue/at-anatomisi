@@ -1,0 +1,48 @@
+CompositeController{
+	
+	SpinalController {
+		<< neural_delays_Horse_v1.zml >>
+		
+		MuscleGroup { name = HFL muscles = "*HF*" antagonists = "HEX" }
+		MuscleGroup { name = HEX muscles = "*HE*" antagonists = "HFL" }
+		MuscleGroup { name = KFL muscles = "*KF*" antagonists = "KEX" }
+		MuscleGroup { name = KEX muscles = "*KE*" antagonists = "KFL" }
+		MuscleGroup { name = AFL muscles = "*AF*" antagonists = "AEX" }
+		MuscleGroup { name = AEX muscles = "*AE*" antagonists = "AFL" }
+		MuscleGroup { name = SCR muscles = "*ScR*" antagonists = "SCP" L_MN_weight = 0.5~0.1<0,2> }
+		MuscleGroup { name = SCP muscles = "*ScP*" antagonists = "SCR" L_MN_weight = 0.5~0.1<0,2> }
+		MuscleGroup { name = SFL muscles = "*SF*" antagonists = "SEX" }
+		MuscleGroup { name = SEX muscles = "*SE*" antagonists = "SFL" }
+		MuscleGroup { name = EFL muscles = "*EF*" antagonists = "EEX" }
+		MuscleGroup { name = EEX muscles = "*EE*" antagonists = "EFL" }
+		MuscleGroup { name = WFL muscles = "*WF*" antagonists = "WEX" }
+		MuscleGroup { name = WEX muscles = "*WE*" antagonists = "WFL" }
+		
+		signature_postfix = ""
+		
+		planar = 1
+		activation = lin_tanh_125_750
+		#activation = linear
+		
+		#MN_activation = relu
+		MN_bias = -0.1~0.02<-2,2>
+		L_MN_weight = 1~0.2<0,4>
+		L_bias = -0.5
+		
+		IA_bias = 0 #~0.001<-1,1>
+		L_IA_weight = 1 #~0.005<0,2>
+		IA_IA_ant_weight = -0.5~0.2<-4,0>
+		IA_MN_ant_weight = -1~0.2<-4,0>
+		
+		IB_bias = 0 # -0.2~0.001<-4,0>
+		F_IB_weight = 1 #~0.005<0,8>
+		#L_IB_weight = 0 # .2~0.005<0,2>
+		#IB_IB_ant_weight = -0.92~0.1<-2,2>
+		#IB_IA_weight = 0.2~0.01<0,2>
+		IB_MN_weight = 0.5~0.2<-4,4>
+		IB_MN_ant_weight = -0.5~0.2<-4,4>
+	}
+	
+	
+	
+}

@@ -1,0 +1,49 @@
+# v2: set min/max limits, changed init mean and std
+# v2b: added connections for biarticular muscles
+ReflexController {
+	symmetric = 1
+	
+	# Muscle reflex settings
+	$std = 0.1
+	$C0 = { mean = 0.15 std = 0.1 min = -1 max = 1 }
+	$KL = { mean = 1.1 std = $std min = 0 max = 2 }
+	$KLA = { mean = -0.7 std = $std min =-2 max = 0 }
+	$KLA2 = { mean = -0.35 std = $std min =-2 max = 0 }
+	$KF = { mean = 1.2 std = $std min = -2 max = 2 }
+	$KFA = { mean = -0.8 std = $std min =-2 max = 2 }
+	$KFA2 = { mean = -0.4 std = $std min =-2 max = 2 }
+	
+	# Monosynaptic reflexes
+	MuscleReflex { target = iliopsoas C0 = $C0 KL = $KL KF = $KF delay = 0.010 }
+	MuscleReflex { target = glut_max C0 = $C0 KL = $KL KF = $KF delay = 0.010 }
+	MuscleReflex { target = rect_fem C0 = $C0 KL = $KL KF = $KF delay = 0.010 }
+	MuscleReflex { target = hamstrings C0 = $C0 KL = $KL KF = $KF delay = 0.010 }
+	MuscleReflex { target = vasti C0 = $C0 KL = $KL KF = $KF delay = 0.020 }
+	MuscleReflex { target = bifemsh C0 = $C0 KL = $KL KF = $KF delay = 0.020 }
+	MuscleReflex { target = gastroc C0 = $C0 KL = $KL KF = $KF delay = 0.020 }
+	MuscleReflex { target = soleus C0 = $C0 KL = $KL KF = $KF delay = 0.035 }
+	MuscleReflex { target = tib_ant C0 = $C0 KL = $KL KF = $KF delay = 0.035 }
+	
+	# Antagonsitic reflexes
+	MuscleReflex { source = glut_max target = iliopsoas KL = $KLA KF = $KFA delay = 0.010 }
+	MuscleReflex { source = iliopsoas target = glut_max KL = $KLA KF = $KFA delay = 0.010 }
+	MuscleReflex { source = iliopsoas target = hamstrings KL = $KLA2 KF = $KFA2 delay = 0.010 }
+	MuscleReflex { source = hamstrings target = iliopsoas KL = $KLA2 KF = $KFA2 delay = 0.010 }
+	MuscleReflex { source = hamstrings target = rect_fem KL = $KLA2 KF = $KFA2 delay = 0.010 }
+	MuscleReflex { source = hamstrings target = vasti KL = $KLA2 KF = $KFA2 delay = 0.020 }
+	MuscleReflex { source = rect_fem target = glut_max KL = $KLA2 KF = $KFA2 delay = 0.010 }
+	MuscleReflex { source = rect_fem target = hamstrings KL = $KLA2 KF = $KFA2 delay = 0.010 }
+	MuscleReflex { source = rect_fem target = bifemsh KL = $KLA2 KF = $KFA2 delay = 0.020 }
+	MuscleReflex { source = rect_fem target = gastroc KL = $KLA2 KF = $KFA2 delay = 0.020 }
+	MuscleReflex { source = vasti target = hamstrings KL = $KLA2 KF = $KFA2 delay = 0.020 }
+	MuscleReflex { source = vasti target = bifemsh KL = $KLA2 KF = $KFA2 delay = 0.020 }
+	MuscleReflex { source = vasti target = gastroc KL = $KLA2 KF = $KFA2 delay = 0.035 }
+	MuscleReflex { source = bifemsh target = rect_fem KL = $KLA2 KF = $KFA2 delay = 0.020 }
+	MuscleReflex { source = bifemsh target = vasti KL = $KLA2 KF = $KFA2 delay = 0.020 }
+	MuscleReflex { source = gastroc target = rect_fem KL = $KLA2 KF = $KFA2 delay = 0.035 }
+	MuscleReflex { source = gastroc target = vasti KL = $KLA2 KF = $KFA2 delay = 0.035 }
+	MuscleReflex { source = gastroc target = tib_ant KL = $KLA2 KF = $KFA2 delay = 0.035 }
+	MuscleReflex { source = tib_ant target = gastroc KL = $KLA2 KF = $KFA2 delay = 0.035 }
+	MuscleReflex { source = tib_ant target = soleus KL = $KLA KF = $KFA delay = 0.035 }
+	MuscleReflex { source = soleus target = tib_ant KL = $KLA2 KF = $KFA2 delay = 0.035 }
+}

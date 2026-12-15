@@ -1,0 +1,12 @@
+lig_FDS_l_or_r,   thigh_l,   -0.4599,   -0.1254,   -0.1689    
+lig_FDS_l_ins_r,   metatarsus_l,   -0.7059,   -0.5237,   -0.1101    
+lig_FDS_r_or_r,   thigh_r,   -0.4599,   -0.1254,   0.1689    
+lig_FDS_r_ins_r,   metatarsus_r,   -0.7059,   -0.5237,   0.1101    
+lig_PT_l_or_r,   thigh_l,   -0.4163,   -0.2550,   -0.1978    
+lig_PT_l_via1_r,   shank_l,   -0.4353,   -0.3045,   -0.1956    
+lig_PT_l_via2_r,   shank_l,   -0.6086,   -0.6111,   -0.1342    
+lig_PT_l_ins_r,   metatarsus_l,   -0.6483,   -0.6947,   -0.1244    
+lig_PT_r_or_r,   thigh_r,   -0.4163,   -0.2550,   0.1978    
+lig_PT_r_via1_r,   shank_r,   -0.4353,   -0.3045,   0.1956    
+lig_PT_r_via2_r,   shank_r,   -0.6086,   -0.6111,   0.1342    
+lig_PT_r_ins_r,   metatarsus_r,   -0.6483,   -0.6947,   0.1244    

@@ -1,0 +1,39 @@
+CmaPoolOptimizer {
+	signature_prefix = DATE_TIME
+	use_predicted_fitness_stop_condition = 0
+	
+	#init { file = par/HorseTrot-15.777.par use_std = 0 exclude = "*.offset" }
+	
+	SimulationObjective {
+		max_duration = 10
+		signature_postfix = gaitfwd
+		
+		# Model used in simulation
+		ModelHyfydy {
+			#model_file = models/Horse_v8_global_17D50M4L_v13_hang.hfd
+			#model_file = models/Shadowfax8g13v5N_hang.hfd
+			model_file = models/Shadowfax8g13v5NL_hang.hfd
+			#model_file = models/Horse_v8_global_17D50M4L_v13.hfd
+			#state_init_file = models/Trot.zml
+			#state_init_file = models/Pace.zml
+			state_init_file = models/Walk.zml
+			
+			#initial_state_offset =	0~0.01<-0.5,0.5>
+			#initial_state_offset_exclude = "*_tx;*_ty"
+			
+			fixed_control_step_size = 0.005			
+			zero_velocity_equilibration = 1
+		}
+		
+		<< controllers/spinal_Horse_v2.scone >>
+		
+		CompositeMeasure {
+			
+			EffortMeasure {
+				weight = 0.1
+				measure_type = Wang2012
+				use_cost_of_transport = 1
+			}
+		}
+	}
+}

@@ -1,0 +1,13 @@
+joint_name,angle_in_rad
+hip,-0.129678030955849
+knee,0.584066645294532
+ankle,-0.383405844632999
+MTP,-0.6475
+SCT,-0.469159592633097
+shoulder,0.994485428835185
+elbow,-0.431048164318958
+wrist,-0.131285450759639
+MCP,-0.6109
+
+
+These joint angle offsets result in a vertically stacked, neutral posture in the base models

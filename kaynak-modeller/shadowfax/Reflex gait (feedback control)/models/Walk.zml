@@ -1,0 +1,38 @@
+values {
+	hip_flexion_r = 0.276615
+	knee_angle_r = -0.201192
+	ankle_angle_r = 0.182546
+	SCT_angle_r = 0.0530879
+	shoulder_angle_r = 0.246398
+	elbow_angle_r = -0.0539056
+	wrist_angle_r = -1.10852
+	hip_flexion_l = -0.118706
+	knee_angle_l = -0.0759071
+	ankle_angle_l = 0.227389
+	SCT_angle_l = 0.0792478
+	shoulder_angle_l = 0.0793107
+	elbow_angle_l = -0.233657
+	wrist_angle_l = -0.345464
+	pelvis_tilt = 0.04922
+	pelvis_tx = 0
+	pelvis_ty = 1.11932
+}
+velocities {
+	hip_flexion_r = 0.555767
+	knee_angle_r = 1.44685
+	ankle_angle_r = -0.102559
+	SCT_angle_r = 0.448987
+	shoulder_angle_r = -0.975257
+	elbow_angle_r = 4.16245
+	wrist_angle_r = 0.20367
+	hip_flexion_l = -0.829655
+	knee_angle_l = -0.567086
+	ankle_angle_l = 0.0443492
+	SCT_angle_l = -0.791655
+	shoulder_angle_l = 0.807183
+	elbow_angle_l = -1.3429
+	wrist_angle_l = -0.247679
+	pelvis_tilt = 0.206455
+	pelvis_tx = 1.23941
+	pelvis_ty = -0.179144
+}

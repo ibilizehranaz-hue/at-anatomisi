@@ -1,0 +1,65 @@
+CmaPoolOptimizer {
+	signature_prefix = tv1_reinPGW3_std30_vmax66_contacts_20s_
+	min_progress = 1e-5
+	#min_progress = 0.1	
+	#min_progress_samples = 200	
+
+	optimizations = 10
+	use_predicted_fitness_stop_condition = 0
+	random_seed = 88
+	
+
+		#reinit previous simulations 
+	#init = {file = par/3771_36.832_0.433_equalGRFtolt.par std_factor = 50}
+	
+	#init = {file = par/6460_0.467_0.462_6.6vmax_TCwalk.par std_factor = 30}
+	init = {file = par/tv1_reinPGW3_std30_vmax66_contacts_20s.par std_factor = 30}
+	
+	
+	
+	SimulationObjective {
+		max_duration = 20
+		
+		# Model used in simulation
+		ModelHyfydy {
+			#model_file = models/Shadowfax8g13v5N.hfd
+			#model_file = models/Shadowfax8g13v5NL.hfd
+			#model_file = models/Shfx8g14v5NL.hfd
+			model_file = models/Shfx8g14noneckjoint_contF.hfd  #this model version has contact parameters that are matched to the OpenSim version
+			
+			#muscle parameters
+			v_max = 6.6
+			activation_rate= 51.5464
+			deactivation_rate= 12.9032
+			
+			
+			viscous_friction_factor = 0.25  #this is multiplied with dynamic friction to calculate the viscous friction
+			
+			#state_init_file = models/Trot.zml
+			#state_init_file = models/Pace.zml
+			state_init_file = models/Walk.zml
+			
+			initial_state_offset =	 0~0.03<-0.75,0.75>
+			initial_state_offset_exclude = "*_tx;*_ty*;*_tilt*"
+			
+			fixed_control_step_size = 0.005			
+			zero_velocity_equilibration = 1
+			
+			
+		}
+		
+		<< controllers/spinal_horse_v2_widerange.scone >>  
+
+		
+		#<< measures/MeasureRun.scone >>
+		#<< measures/MeasureGait10.scone >>
+		<< measures/MeasureGait10.scone >>
+		#<< measures/MeasureGait175.scone >>
+		
+		#<< measures/MeasureGait10KAlimitpenalty.scone >>
+		#<< measures/MeasureGait175KAlimitpenalty.scone >>
+	}
+}
+
+
+

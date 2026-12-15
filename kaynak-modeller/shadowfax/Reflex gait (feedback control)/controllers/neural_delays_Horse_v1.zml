@@ -1,0 +1,37 @@
+neural_delays {
+	pelvis_tilt = 0.100
+	pelvis_list = 0.100
+	pelvis_rotation = 0.100
+	pelvis_rx = 0.100
+	pelvis_ry = 0.100
+	pelvis_rz = 0.100
+	lumbar_extension = 0.100
+	lumbar_bending = 0.100
+	lumbar_rotation = 0.100
+
+	AETF = 0.04
+	AF = 0.04
+	EEWF = 0.04
+	EE = 0.03
+	EFWE = 0.04
+	EF = 0.03
+	HEKE = 0.02
+	HEKFAE = 0.03
+	HEKF = 0.02
+	HE = 0.01
+	HFKE = 0.02
+	HF = 0.01
+	KEAFTE = 0.04
+	KE = 0.03
+	KFAE = 0.03
+	KF = 0.03
+	SEEF = 0.02
+	SE = 0.01
+	SFEE = 0.02
+	SF = 0.02
+	ScPSE = 0.02
+	ScP = 0.01
+	ScRSE = 0.03
+	ScRSF = 0.01
+	ScR = 0.01
+}
