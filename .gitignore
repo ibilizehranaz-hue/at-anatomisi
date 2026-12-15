@@ -1,0 +1,32 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Yayın ve gizli dosyalar
+.vercel
+.env*
+.claude/
+
+# 100 MB'tan büyük özgün arşiv (GitHub sınırı); içeriği kaynak-modeller/shadowfax/ altında açık hâlde var
+/kaynak-modeller/shadowfax-dis/

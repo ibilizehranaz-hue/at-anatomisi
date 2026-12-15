@@ -1,0 +1,184 @@
+{
+  "_aciklama": "Gerçek taramaların atın içine oturtulması için ince ayarlar. t: segmentin hangi noktası atın eklemine sabitlensin (0 = üst eklem, 1 = alt eklem). eksenSinir: boy uzatma/kısaltma sınırı. enine: kalınlık ölçeği (boşsa genel ölçek). kaydir: metre cinsinden ek kaydırma [x sol, y yukarı, z ileri].",
+  "govde": {
+    "t": 0.5,
+    "eksenSinir": [
+      0.9,
+      1.15
+    ],
+    "enine": null,
+    "kaydir": [
+      0,
+      0,
+      0
+    ]
+  },
+  "boyun": {
+    "t": 0.0,
+    "eksenSinir": [
+      0.9,
+      1.3
+    ],
+    "enine": null,
+    "kaydir": [
+      0,
+      0,
+      0
+    ]
+  },
+  "kuyruk": {
+    "kaydir": [
+      0,
+      0,
+      0
+    ]
+  },
+  "scapula": {
+    "t": 0.6,
+    "eksenSinir": [
+      0.9,
+      1.2
+    ],
+    "kaydir": [
+      0,
+      0,
+      0
+    ]
+  },
+  "humerus": {
+    "t": 0.7,
+    "eksenSinir": [
+      0.9,
+      1.2
+    ],
+    "kaydir": [
+      0,
+      0,
+      0
+    ]
+  },
+  "forearm": {
+    "t": 0.5,
+    "eksenSinir": [
+      0.9,
+      1.2
+    ],
+    "kaydir": [
+      0,
+      0,
+      0
+    ]
+  },
+  "metacarpus": {
+    "t": 0.5,
+    "eksenSinir": [
+      0.9,
+      1.2
+    ],
+    "kaydir": [
+      0,
+      0,
+      0
+    ]
+  },
+  "finger": {
+    "t": 0.3,
+    "eksenSinir": [
+      0.9,
+      1.2
+    ],
+    "kaydir": [
+      0,
+      0,
+      0
+    ]
+  },
+  "femur": {
+    "t": 0.5,
+    "eksenSinir": [
+      0.9,
+      1.2
+    ],
+    "kaydir": [
+      0,
+      0,
+      0
+    ]
+  },
+  "shank": {
+    "t": 0.5,
+    "eksenSinir": [
+      0.9,
+      1.2
+    ],
+    "kaydir": [
+      0,
+      0,
+      0
+    ]
+  },
+  "metatarsus": {
+    "t": 0.5,
+    "eksenSinir": [
+      0.9,
+      1.2
+    ],
+    "kaydir": [
+      0,
+      0,
+      0
+    ]
+  },
+  "toe": {
+    "t": 0.3,
+    "eksenSinir": [
+      0.9,
+      1.2
+    ],
+    "kaydir": [
+      0,
+      0,
+      0
+    ]
+  },
+  "kafatasi": {
+    "uzunluk": 0.53,
+    "egim": 0,
+    "sapma": 0,
+    "kaydir": [
+      0,
+      0,
+      0
+    ]
+  },
+  "kalp": {
+    "merkez": [
+      0.03,
+      1.1,
+      0.62
+    ],
+    "boy": 0.3,
+    "donus": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bagirsak": {
+    "merkez": [
+      0.0,
+      1.12,
+      0.05
+    ],
+    "kutu": [
+      0.44,
+      0.42,
+      0.8
+    ],
+    "donus": [
+      0,
+      0,
+      0
+    ]
+  }
+}

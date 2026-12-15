@@ -1,0 +1,31 @@
+ÖN SOL BACAK — gerçek iskelet (yerleştirilmiş SHADOWFAX), kemik kesiti x ve z aralığı
+y 0.04 x 0.125..0.220 z 0.801..0.878   (toynak kemiği / P3)
+y 0.08 x 0.138..0.209 z 0.792..0.856
+y 0.12 x 0.140..0.201 z 0.781..0.834   (P2)
+y 0.16 x 0.133..0.206 z 0.722..0.814   (P1 + proksimal sesamoidler arkada)
+y 0.20 x 0.136..0.201 z 0.726..0.804   (bukağı eklemi)
+y 0.24 x 0.143..0.193 z 0.751..0.786   (incik kemiği Mc III)
+y 0.32 x 0.147..0.190 z 0.752..0.787
+y 0.40 x 0.136..0.196 z 0.741..0.789
+y 0.48 x 0.122..0.215 z 0.730..0.802   (karpus / diz)
+y 0.52 x 0.115..0.217 z 0.705..0.806   (aksesuar karpal kemik arkada)
+y 0.60 x 0.131..0.197 z 0.744..0.787   (radius)
+y 0.72 x 0.134..0.185 z 0.732..0.775
+y 0.84 x 0.130..0.195 z 0.691..0.753
+y 0.92 x 0.118..0.224 z 0.647..0.749   (dirsek, olekranon arkada)
+ARKA SOL BACAK — gerçek iskelet
+y 0.04 x 0.089..0.187 z -0.965..-0.885 (P3)
+y 0.12 x 0.099..0.163 z -0.960..-0.921
+y 0.20 x 0.094..0.167 z -1.011..-0.928 (bukağı, sesamoidler arkada)
+y 0.28 x 0.109..0.155 z -0.961..-0.917 (Mt III)
+y 0.36 x 0.109..0.149 z -0.943..-0.893
+y 0.44 x 0.103..0.148 z -0.935..-0.872
+y 0.52 x 0.082..0.190 z -0.932..-0.812 (tarsus / topuk eklemi)
+y 0.60 x 0.084..0.175 z -0.902..-0.793 (kalkaneus arkada yukarıda)
+y 0.68 x 0.110..0.177 z -0.887..-0.737
+y 0.76 x 0.113..0.195 z -0.761..-0.646 (tibia)
+y 0.84 x 0.107..0.229 z -0.710..-0.605
+y 0.92 x 0.126..0.222 z -0.674..-0.520 (diz eklemi / patella önde)
+y 1.04 x 0.127..0.207 z -0.623..-0.551 (femur)
+y 1.16 x 0.145..0.201 z -0.630..-0.553
+NOT: ön bacakta ön (dorsal) yüz +z, arka (palmar) yüz −z; arka bacakta ön (dorsal) yüz +z, arka (plantar) yüz −z.

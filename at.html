@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>At Anatomisi</title>
+  </head>
+  <body>
+    <div id="sahne"></div>
+
+    <!-- Sol: aranabilir yapı listesi -->
+    <aside id="liste">
+      <header>
+        <h1>At Anatomisi</h1>
+        <p class="alt">Binici ve veteriner öğrencileri için</p>
+        <p class="yapimci">
+          Yapan: <a href="https://x.com/cosmonotivy" target="_blank" rel="noopener noreferrer">@cosmonotivy</a>
+        </p>
+        <input id="ara" type="search" placeholder="Yapı ara (Türkçe, Latince, İngilizce)…" autocomplete="off" />
+        <p class="ipucu-metni">
+          Atın üzerine tıkla: tıkladığın yerdeki kemik, organ, tendon, damar ya da sinirin kartı açılır.
+          <b>Derinlik</b> ile deriyi soy, <b>Katmanları ayır</b> ile katmanları yan yana diz.
+        </p>
+      </header>
+      <div id="gruplar"></div>
+    </aside>
+
+    <!-- Sağ: seçilen yapının kartı -->
+    <aside id="kart" hidden>
+      <button id="kart-kapat" class="kapat" aria-label="Kartı kapat">×</button>
+      <div class="katman-etiketi" id="kart-katman"></div>
+      <h2 id="kart-ad"></h2>
+      <p class="halk" id="kart-halk"></p>
+      <p class="latince" id="kart-latince"></p>
+      <p class="ingilizce" id="kart-ingilizce"></p>
+      <p id="kart-kisa"></p>
+      <section>
+        <h3>Binici için</h3>
+        <p id="kart-binici"></p>
+      </section>
+      <section>
+        <h3>Veteriner için</h3>
+        <p id="kart-veteriner"></p>
+      </section>
+      <section class="kaynaklar">
+        <h3>Kaynak</h3>
+        <ul id="kart-kaynaklar"></ul>
+      </section>
+    </aside>
+
+    <!-- Üst: katman düğmeleri -->
+    <nav id="katmanlar"></nav>
+
+    <!-- Alt: hareket, derinlik ve ayrıştırma -->
+    <div id="kontroller">
+      <div class="grup" id="hareketler">
+        <span class="baslik">Hareket</span>
+      </div>
+      <div class="grup kaydirici">
+        <label for="derinlik"><span class="baslik">Derinlik</span> <span id="derinlik-deger"></span></label>
+        <input id="derinlik" type="range" min="0" max="6" step="0.01" value="0" />
+      </div>
+      <div class="grup kaydirici">
+        <label for="ayristir"><span class="baslik">Katmanları ayır</span> <span id="ayristir-deger"></span></label>
+        <input id="ayristir" type="range" min="0" max="1" step="0.01" value="0" />
+      </div>
+      <div class="grup" id="gorunumler">
+        <span class="baslik">Görünüm</span>
+      </div>
+      <div class="grup" id="arka-planlar">
+        <span class="baslik">Arka plan</span>
+      </div>
+    </div>
+
+    <div id="ipucu"></div>
+    <div id="yukleniyor">Model yükleniyor… <span id="yuzde"></span></div>
+    <details id="emegi-gecenler">
+      <summary>Modeller ve lisanslar</summary>
+      <ul id="emek-listesi"></ul>
+    </details>
+
+    <script type="module" src="/src/at/main.js"></script>
+  </body>
+</html>
