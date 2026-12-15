@@ -4,6 +4,8 @@ Binici ve veteriner öğrencileri için tarayıcıda çalışan, etkileşimli 3B
 
 Three.js ve Vite ile yapıldı.
 
+**Canlı site:** [at-anatomisi.vercel.app](https://at-anatomisi.vercel.app)
+
 ## Çalıştırma
 
 ```bash
@@ -13,6 +15,8 @@ npm run build    # yayın dosyaları dist/ klasörüne
 ```
 
 Yayınlanan site yalnızca `at.html` sayfasıdır. `index.html` (dönen küp) ilk deneme sayfasıdır ve yalnızca yerelde açılır.
+
+Site Vercel'de bu depoya bağlıdır: `main` dalına gönderilen her değişiklik otomatik olarak derlenip yayınlanır. Derleme ayarları kökteki `vercel.json` dosyasındadır.
 
 ## Klasörler
 
